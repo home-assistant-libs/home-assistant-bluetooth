@@ -30,14 +30,14 @@ python = ">=3.11,<3.14"
 habluetooth = ">=4.0"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.4"
-setuptools = "^80.9.0"
-wheel = "^0.45.1"
+pytest = "^9.0.0"
+setuptools = "^84.0.0"
+wheel = "^0.48.0"
 bleak = ">=1.0.1"
 pytest-cov = "^7.0.0"
 
 [tool.poetry.group.test_build.dependencies]
-twine = "^6.2.0"
+twine = "^7.0.0"
 
 [tool.semantic_release]
 version_toml = ["pyproject.toml:project.version"]

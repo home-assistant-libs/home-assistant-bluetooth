@@ -12,6 +12,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: browniebroke/hacktoberfest-labeler-action@v2.6.0
+      - uses: browniebroke/hacktoberfest-labeler-action@133f7f0ca0f4f5631e99abbf182a0491434c9d2d # v3.0.0
         with:
           github_token: ${{ secrets.GH_PAT }}
