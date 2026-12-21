@@ -155,7 +155,7 @@ jobs:
     needs:
       - build_release
 
-    if: github.ref_name == 'main'
+    if: github.ref_name == 'main' && needs.build_release.outputs.released == 'true'
     runs-on: ubuntu-latest
     environment: release
     concurrency: release
